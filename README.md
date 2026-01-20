@@ -68,6 +68,8 @@ Acesse a aba Dashboard.
 Utilize os filtros e segmentações para explorar os dados.
 
 
-👤 Autor
+👤 Autor:
+
+Elvis Jubini.
 
 Projeto desenvolvido para fins educacionais como parte de um desafio de criação de dashboard em Excel.
